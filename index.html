@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fieldnote | Company research</title><link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{background:#f5f5ef;color:#173d33;font:16px/1.5 Arial;margin:0}main{max-width:1050px;margin:auto;padding:28px}
+header,form,.row,footer{display:flex;align-items:center;justify-content:space-between;gap:12px}header{border-bottom:1px solid #cad3ca;padding-bottom:18px}strong{font:bold 26px Georgia}small,h2,footer{font:700 11px Arial;text-transform:uppercase;letter-spacing:1.5px;color:#527064}h1{font:normal clamp(38px,6vw,76px)/1.04 Georgia;letter-spacing:-2px;margin:16px 0}section{margin:10vh 0 0;max-width:780px}p{margin:8px 0 16px}form{background:white;border:1px solid #bdcfc3;padding:7px;border-radius:12px;margin:28px 0 14px}input{width:100%;min-width:0;border:0;padding:10px;font:inherit;color:inherit}button{background:#125440;color:white;cursor:pointer;font:bold 15px Arial;padding:15px 21px;border:0;border-radius:8px;white-space:nowrap}button:hover{background:#28785c}nav button,#options button{color:inherit;background:transparent;border:1px solid #bccdc1;font:14px Arial;padding:7px 13px;margin:4px}nav button:hover,#options button:hover{background:#dfebdd}
+article{background:white;border:1px solid #d7ded6;border-radius:14px;padding:32px;margin:18px 0}article h1{font-size:44px;margin:6px 0}h2{margin:0 0 10px}a{color:#116852;text-underline-offset:3px;overflow-wrap:anywhere}aside{display:grid;grid-template-columns:1fr 1fr;gap:24px;border-top:1px solid #d7ded6;padding:20px 0}ol{padding-left:22px;margin:0}li{margin:6px 0}address{background:#eaf3e5;font-style:normal;padding:20px;border-radius:10px}footer{margin-top:18px;font-size:10px;letter-spacing:1px;flex-wrap:wrap}.ready section{margin:0}.ready section> :not(form){display:none}#status{color:#67522f}#result:empty{display:none}
+@media(max-width:640px){main,article{padding:16px}aside{grid-template-columns:1fr}button{padding:13px 10px}header small{font-size:9px}.row{flex-wrap:wrap}article h1{font-size:33px}}
+@page{size:A4;margin:13mm}
+@media print{body{background:white;font:10.5pt/1.35 Arial}main,article{padding:0;border:0}section,#options,#status,button,details{display:none}aside{grid-template-columns:1fr 1fr;padding:12px 0}article h1{font-size:26pt}address{print-color-adjust:exact}a{color:#125440}}
+details{font-size:14px;margin-top:12px;color:#527064}summary{cursor:pointer}#status{margin-top:10px}</style>
+<style>
+#home{color:inherit;text-decoration:none;white-space:nowrap}
+#home:hover{color:#28785c}
+form{position:relative}
+form:focus-within{border-color:#28785c;box-shadow:0 0 0 3px #12544016}
+input:focus{outline:none}
+#suggestions{position:absolute;z-index:5;top:100%;left:0;right:0;padding:6px;background:white;border:1px solid #c7d6ce;border-radius:12px;box-shadow:0 12px 24px #15392718;max-height:min(295px,42vh);overflow:auto}
+#suggestions button{display:flex;width:100%;align-items:center;justify-content:space-between;gap:12px;text-align:left;white-space:normal;overflow-wrap:anywhere;background:white;color:inherit;font-weight:500;padding:12px}
+
+#suggestions button:hover,#suggestions [aria-selected=true]{background:#eaf3e5}
+</style>
+<main><header><a href="/" id="home" aria-label="Fieldnote home"><strong>◩ Fieldnote</strong></a><small>Company research agent</small></header>
+<section><small>Python research agent · First meeting prep</small><h1>Know the company<br>before you walk in.</h1><p>Find key people, recent news and three questions to bring to the table.</p>
+<form><input required maxlength="100" aria-label="Company name" placeholder="Enter a company name" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="suggestions"><button>Research ↗</button><div hidden id="suggestions" role="listbox" aria-label="Company suggestions"></div></form>
+<nav>Try <button>Infosys</button><button>Microsoft</button><button>Tata Motors</button></nav></section>
+<div id="status" role="status"></div><div id="options"></div><article id="result"></article></main>
+<script src="app.js"></script></html>

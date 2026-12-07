@@ -1,0 +1,24 @@
+Subject — AI & Automation Intern | Company Research Agent | Het Chaniyara
+
+Dear Mr Gandhi,
+
+Please find my Company Research Agent submission below.
+
+Live app — [paste your deployed URL]
+GitHub — [paste your repository URL]
+Demo — Fieldnote-demo.mp4 (attached, 54 seconds)
+
+Approach and AI use
+
+I built a Python research agent with a FastAPI interface and a standalone command-line mode.
+It searches for company profiles and news, then checks company websites for missing facts.
+It follows relevant About, Leadership and Contact links and records the outcome of each step.
+I used scikit-learn to rank business headlines and reduce duplicate coverage.
+OpenAI Codex helped me implement the agent, write tests and prepare the demo.
+The AI-generated parser initially missed Infosys’s decision-makers because the label contained a non-breaking space.
+I used Codex to normalize whitespace before matching labels and checked the result in Chrome.
+The final brief includes source links, three meeting questions and a one-page PDF option.
+
+Regards,
+Het Chaniyara
+23BCP033
